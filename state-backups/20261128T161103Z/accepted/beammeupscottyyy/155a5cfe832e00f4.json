@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.2.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/Users/Shared/riemann-at-home/lean",
+  "build_id": "155a5cfe832e00f4",
+  "machine": {
+    "os": "Darwin 23.1.0",
+    "arch": "arm64",
+    "cpu": "Apple M3 Pro",
+    "cores": 12
+  },
+  "started": "2026-11-28T11:56:37Z",
+  "recorded": "2026-11-28T16:09:39Z",
+  "busy_seconds": 15182,
+  "modules_compiled": 2867,
+  "bitmap_b64": "H4sIAAAAAAAC/+2cX2gURxjAv9m9Jmua3E3DkV5VuLF/SCil3ktFEbxR86IUvL72pVIfQkHaUBAf0iRjFC2+mIc+5ME/EXz1oYhYULgNShFESAttoaHNCYJQLSqpeiR3O53ZP3e7d8ldkl5oa74f5G5mZ3bmm2++/SYz+3EASGNINWm0tOFu4Lp5y80w75q+AkJ3lQTSnwsutxC+DWjttQ1LVWZKIAIG2b1vYIzGGrbrDcOVHSC2HEliFXXG0MoQBEEQBEEQBEEQBEEQBEEQBEEQBHlZEGSpkuDVKKtkMzUlVXg1Setf8tazsWmNtpaP9ISpJIsZa6dKitaEvET8l+yZ4HQgCIIgCIIgCLIesJpXaRTHzlCDCLLOsIHS1Z2asHiTU1LmNo8gawx3F79+A0R4faORdU14me7oncJdEnvdWoExpwB2L7FicvpDfFNt723UXzkPQ9+yF2Lk3+XtV1AHCIIgCIIgCLJuaIeirJAWBfW5kHVLvoLtwXbvrvzkKCFwfIyqPaaQaQA7K+VOtW/Ud3WvpL8dDOJ6w3nIeCGzC7Nlx++6C8ZL6supCvNC/Y0m1tl02GUpS/K3D+Tcw/C2e7A6S/nHe58MPfWPquyBNnd7Pyll00g929k07aVmZBbGOYe2PyhPTUFnXN97mPcE+3Ud5PgGFAZMEOVXIfv+1LewZWgk3BZr0leP//3pLoDuCaKH8Z2adueBCVDc4RY5Mi/T9+SF79WlDEtyxlQlGo80Y0UOMjqUmB1W5WRhfLGOzSCRqTbydA6KYF+H3J0vKsOrMu3lerq0oR8qfET6AG5+fXY4Q0FMTO+3ct9MHfyyHdp/x5gqCB0m8fuL60M0erUSz5zO28p9FHxbfizzb8ZOHnn2SwLEu+Y77tyWpAmGm+LgxrUO+tPoR836EsSENmniTWdd6F2M6eKQhIIvLzyvJLOr1s1yYnBH/qH+ixGHuProXEc78bqloJWs1eFfxb763c+fN5/5iy749nRtbqY8e1SWZJhEH+FUhGOuwxo0aETcVMh87XQSThFXzbpUWRTlwfnpDeLc2mrdz8LzP0fMR7nzD+Tlq6PbjtwO/M/t4/0/vnbidXd9lGbjEYlyNKsfj4TvZgejod9PguYY8KIZp5aaSH2LIEUZhYRVxX0JhKEviTM6fckyckI9OSkQXbUSZYIHS43b6kx2iMrDM0n2kKrhLapTDlx1815Ryzmxxev3s/k7zsy52Z/S8Fw2JHFlGGQwfP04yvbExQNsJT88Jt4SgbKy6LARBGnC2EFmwa+E9J181qscmPLyOf36q7ULX8FcQSPnw5nORjW3r/xHGcWerTng4nP+4bFR42Mm6CRJuU7d1n5dyHv5+QXl5ZN1N5JFnD7zRkz0KilYVBGi8i+R40nJo8t4rqbp/wUC/gZGfZTzi1UAAA==",
+  "olean_digest": "1e5ef5f0a4bbc704146b15f5b867ea3af093a807f8214f2d00278e4ab5ce28b8",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}

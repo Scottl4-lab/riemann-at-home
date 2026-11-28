@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.2.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/Users/Shared/riemann-at-home/lean",
+  "build_id": "155a5cfe832e00f4",
+  "machine": {
+    "os": "Darwin 23.1.0",
+    "arch": "arm64",
+    "cpu": "Apple M3 Pro",
+    "cores": 12
+  },
+  "started": "2026-11-28T11:56:37Z",
+  "recorded": "2026-11-28T17:00:15Z",
+  "busy_seconds": 18218,
+  "modules_compiled": 3423,
+  "bitmap_b64": "H4sIAAAAAAAC/+2cW2hcRRiA/zm73T2Jye5BlrqmYib10qUUuw8ittLutAapInTjU9GHRovkpWhQxIeQZlokSh9Mij4EkTSir4Lig4Ktu7Xqi0pbHxRssVsQghLdxhizuM0ZZ859b9nNDav5v4dlbmfm/+f27/xndgGQpSF+UFvTim8FpqrXrQi101QKcNVUAkhv1k1eQ9gDYFSntTUqTKVABDSy79GBE0Z4yXptNSzZAcKtSBL2ujOMswxBEARBEARBEARBEARBEARBEARBkP8LnDTKcV+NUi+arsrxYX7QqH3JW0tX0xKRNdf0lZCULKytX1caOJuQVXFz3Ua4meYzwcmBIAiCIAiCIMhGQF/dyZFiDyLIBiMPhrEyr0kp1sRL2q+qR48Mst4wy/j1asCD9s2osGtcJmjqJ20VcMskblOlmDuZkwD7aH2LyYxLsS3VrUcMp/RRLaW1aoiRf5e7N2EfIAiCIAiCIMiGIQol4dHNC/KznLFyboiMe9z7Vhx+edOz6Tf+GHriu75ZkRsTIiNUNldP7W69Ndq2a/qh1w9phy+8GFkQmfLVRdNpuhPGTVHBgvqIExp43Pv7E2KfUvX18Kq0q48D0Yb5eeevU5Q6sQae5DoOIULck7Z/VXAqcBWQbqcpbvW/ZETMlWVaKtRxAE7ez6KzfrfkxMPXh2YdxfMDEet4PyVE05t635hbrtgiXJZDN84YRH41WPIcdMTUs0fZnUnXGyBrvx0KA0cgv3gLjNz35YfQM3SsYhyf9sMzp9q2DhZFkfquc32zdsaS8Jm9AF0TRGn8SQzAnA4BlHZZWabUpPuaOP2VTErTBKNUFjJiFSLrFY6Mdilmu+55FsbrKRlyA2nvEpQ+OwclyH8K2a+f99TzuWjHNneqiX6k0EdSAOdfe3s4bQCfuPiYnn3zXP8LUYj+hB48CDiT2M/1+4Mv9Wollj6ZyweWeFHktoZHX5r/IX5DbA/do9vbTgg0K6SWRgRg0F5OOjASkCCsFlK+xx7Omqt3EbW0grfgOGvtep6/6S2fVu7g+quoIEIraKMUb7LN1KO/tiVTdNcxBWvH8Lo5/8LudOi1ot/fMfanUXbm08dzZcduBIinjn9u8A+Kp++V88FJ81TdO9oFfSqwezD61MHsW2f3nN/h7QzdCXiVWN2s2zu3wZy9n50h5hc79ZkM/PXbsdBMdnJavD8/sjBcjDrDcuXdRxZOTd5m2cdmA80XK6Nyagh7mCkMVl79vu5WR4GVMr8bSTmQah3wUKlKaxKwM8AcCbimkviYCr+na1kuV04SeGe1RGnrdYVcWFJvvSPRzr3FM0X2E3/isXrqMGCymR0lJedEj93uL+YFcfmqmBfNiH80rMYo7i1HEY2/c5Au56ovv4ubYu7sZ3vEKtYygiAbhRP9VIcfSU9qdH6b3MB6gWchudLKGhm+wnLs/WQw0rFUyQeX/zMIvn9nFhh/jj1+fER7knJjiiStTT2v9nUuruX+LstdPlF7hqmz6VNbY6KsJKeVHcG9r0SmLSULmnGAbFXV/wk4/AMWGRJli1UAAA==",
+  "olean_digest": "409f9a612a23eb6a476d89399b91ad51037b3258f208bd8e54b0a23b058a72c2",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}

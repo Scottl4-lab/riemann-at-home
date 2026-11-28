@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "6f4ee6e6f339470c",
+  "machine": {
+    "os": "Linux 6.8.0-149-generic",
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen 7 7700X 8-Core Processor",
+    "cores": 16
+  },
+  "started": "2026-11-26T05:29:17Z",
+  "recorded": "2026-11-28T17:33:20Z",
+  "busy_seconds": 184357,
+  "modules_compiled": 174087,
+  "bitmap_b64": "H4sIAAAAAAACA+2av2/UMBTHAx1uYGjZYLqRP4ClCzILrBU7EmJiZGRAqgtDGZBgBolmYGBgAImFCVPEfiNCIKUI0UhIKEWHdA3J2eTnxU7inJNLqwO+H+nuklxsP/s9P7/nRAjwl+DEX1T7N59Kx+nNKYFxC5wKL/phLD31onoAAABo8DQeebjnFiehvjzlqodmLRYDEyazI1sk3l2SZtqwFGTS2LNe+O0ECdWekMb1hIpvhiuU0DbXrKUmcb2sateXxsQhoaQi2+9sIGNZ0+m4TEyLqGPUyTw1JjeX0fm6q6SpyLS2GWXkPmm0FxhZsCmB6UjIuAs6gqi7dFsMeaQ937Biu2q/gddZADevlJbUNda2aj6ZqBiF8x2UWynNyg2aTSSliDPSWOINXop2K7IdNk4po1H1TF2yPHa+7CAXiqLbCe6H5YXknlETxxHoq26nft0Yac20KF2UvJDLvbmgaGaDPNkVhBNPM7dJpPT3sf69dOFM/VZSsztR3OPMnsbR9ad0pjIWEoPZz438pKNJ+0hbt6m9Jcg+jln8Qfs3qLlG6y9Q+ZSYrnVUWV1YbBIbyx+3VlbVs/u6iNB8SQrn+oCu/yeG5zsmq1er/ZS8x3TSLUxqhLyde8uLwf5SmENwtNXz8nR1yp7DbgxfPbP8aOVX21hYswhNSlaQfJNyMHft0Chx49LEapThQOO5bL0D7xguMkeMdwUPCh2oyxpVPEE8K4dms4H1Y4fp+DOv4mxZR+1qpSfaaeD2lo8kPJLiG5Z1K/zdKQvhvJ/ksCfaueQvjw38zxzfS8atm40tPZDtwZ6Xznb2nbSbM/XLinSPWnFBj3cpYtPFhJ+Geej8s/8USc0yepzjdn8CAtBX1o0hAAAAAAAAAPSaZGzsJL8kOz+l5B7VDQQ2O3rZkC07It4UiXeCwlVPfCxt4vH4z3SXIdstItG16HBjMy2b7x3ceSBn/bQ+I88uuHHm70cCPiRmqf2rNlsCY/3+ghd3xZfGixdPU0amaiCrlec3gZwJIhcEAIBjxZ0KhjfpwT/Nkhk4PVwSQaKI7Ef8+1Xkz7Gd5MUQOznhwRNmp0EaFdIbEaP/zHpufRbP/e/b79o9ePPE0LIuWpZ15uaKbH+TItZNn8VSy6q3T3qXrF6+9Ox+dDiwCrZUNdzOs5Y3B106p+Q/9NzJK7sfTq+vra1fH2wNXl8dDpZNGUFT3uPIN/I840uvchPtsTT9447GedS8Q3bCyvTnCwAAAAAAAICUXoyTYLw226FUzkt3MFgAAAAAAAAAAMBRgRdBQC3WH12I2HSLVQAA",
+  "olean_digest": "b2d6ffd67fa0bb14ded7a5800e63e2f5b5dc2f93c32667be2a9e4fd6f9b4ebb1",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}

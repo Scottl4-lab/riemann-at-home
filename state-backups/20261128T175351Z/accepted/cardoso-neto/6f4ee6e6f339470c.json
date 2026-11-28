@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "6f4ee6e6f339470c",
+  "machine": {
+    "os": "Linux 6.8.0-149-generic",
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen 7 7700X 8-Core Processor",
+    "cores": 16
+  },
+  "started": "2026-11-26T05:29:17Z",
+  "recorded": "2026-11-28T17:43:57Z",
+  "busy_seconds": 184994,
+  "modules_compiled": 174402,
+  "bitmap_b64": "H4sIAAAAAAACA+2cv27UMBzHK4HUgaEzUx+BgQfwBCuP0EdgZKuB4RYkeACkZmBgYACJBwhF7DcjJAwDjcRioSClaRK7ySXXi5Oz80tyd+TQ9yM117tLHPv3+/n3x06rNdgTRHHg1q9V1jq5JCHfQXEt8xffL99KrSB1AACwIS0e+fhHQLqeK9ND+xvuX2R0dnFMKaGg6o13M4rYEZXWkJojYc54wvUvYoTS1tu5teTqrqyaDooh3kRRlm5GAWFd06VcIuolpowGmafF5DqZ31/3KevfA8Nuvlm0l1AtmERClUSdYKSec6nymT5WufZiYsNe234TOdbevC5z8jqbWGv587TbQQWtq32nOdAGIeZUp9C626VzSlHoaxZpc5RiXBYdDp1sPlXbw2XTe4J0ex2rma6uFm1vdLopH+0OpeeaKSYt1sFy4X8p9C/LwFn6rUXLgcWFhfnnb/hqvqSMMPtp1iQsZR/r6zatpyTVjyBqf/MGpXrMhv4wZ6zLGiMzFXcy/by1ZZJ3L8xh0SMnOQvrtgLuNLxYkPxZL6oR82hYmuQ2oU+dp7w/vJiEOSTbbV41p6toeg7Pmb5KWn1062/fXNgShKKGFSyOrJkOnChS4aZqE0vSnIrdc7Ghc9PAFzo81yqxNBRwwxMUs5KpXdphZIg0o0hZDosVrHeD0bCRva7lN341rPRqULqp1A6i65iKw8XPq/H+h4V6SCRImr1mW5EHH+ZM46YiA72XBKM7n6XL1PnPVLKjUdMg1AD8GzhEAAAAAAAAANhokfH4zHh/x6g9XMshHxzVstDFokix1pUeSf21sYinWqukLP+MK/3otLx2uXbw7GX5Wt9FTiw3DYrKP2/Wf8Vopf3HPksCoX19QRYLJnGtc2q1myKoamBHmbMSRC0IAAA7RWaQAfjPmdifivDLiXQkq7avA73cxxaLB0O8rJSa5/vbfvhiD3jyXb+Lf88+99t4k5bUOFplutVe7Oy2xT6f83sPH7x9kf92eLDi6TYts0jwRVr2MFJiespIXHWPaI3GEHw3fvX4g23gqQYAAAAAAAAQq4twkVmvrXZ4PVnPziAsAAAAAAAAAABgW+BfKoK1HFwDoJ854otVAAA=",
+  "olean_digest": "7f366fba3505c81a63e0d231fc592e69b2bf35896c7df8be7b84a12ebae258b1",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}
